@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Libreria>
+    <Libros>
+        <Libro>
+            <autor>Cervantes</autor>
+            <titulo>Quijote</titulo>
+            <editorial>El barco de vapor</editorial>
+            <isbn>1234</isbn>
+            <precio>15€</precio>
+        </Libro>
+        <Libro>
+            <autor>Fernando de Rojas</autor>
+            <titulo>La celestina</titulo>
+            <editorial>Hacendado</editorial>
+            <isbn>5678</isbn>
+            <precio>20€</precio>
+        </Libro>
+        <Libro>
+            <autor>Cervantes</autor>
+            <titulo>Mortadelo y filemon</titulo>
+            <editorial>Planeta</editorial>
+            <isbn>3333</isbn>
+            <precio>12€</precio>
+        </Libro>
+    </Libros>
+    <lugar>Getafe</lugar>
+    <nombre>Las hojas</nombre>
+</Libreria>
